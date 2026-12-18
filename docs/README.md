@@ -22,6 +22,7 @@ This folder contains the project's engineering notes, design system rules, phase
 |---|---|
 | [PROJECT_DOCUMENTATION.md](./PROJECT_DOCUMENTATION.md) | Project description, objectives, and summary |
 | [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) | Typography, color, UI rules, and visual standards |
+| [CO_AUTHORING.md](./CO_AUTHORING.md) | Crediting collaborators with `Co-authored-by` trailers |
 | [PHASE_1_VITALS_AND_CHARACTER_SYSTEM.md](./PHASE_1_VITALS_AND_CHARACTER_SYSTEM.md) | Dual vitals and character system plan |
 | [PHASE_2_GARAGE_SPATIAL_MAPPING.md](./PHASE_2_GARAGE_SPATIAL_MAPPING.md) | Garage spatial mapping and interaction fixes |
 | [PHASE_3_NAT_INTERROGATION_SESSIONS.md](./PHASE_3_NAT_INTERROGATION_SESSIONS.md) | Guardian Nat interrogation design |

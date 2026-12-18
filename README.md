@@ -147,6 +147,7 @@ Open **http://localhost:3000**
 - [Project Documentation](./docs/PROJECT_DOCUMENTATION.md)
 - [Architecture & Prolog Guide](./PROLOG_AND_ARCHITECTURE_GUIDE.md)
 - [Design System](./docs/DESIGN_SYSTEM.md)
+- [Co-Authoring Guide](./docs/CO_AUTHORING.md)
 - [Docs Index](./docs/README.md)
 
 ## Optional: Run Prolog Standalone
