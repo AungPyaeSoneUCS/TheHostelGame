@@ -214,3 +214,60 @@ html, body {
     animation: natHover 4s ease-in-out infinite alternate;
   }
 }
+
+/* Responsive / mobile / fullscreen support */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  background: #020504;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+@supports (height: 100svh) {
+  body, #root {
+    min-height: 100svh;
+  }
+}
+
+* {
+  -webkit-touch-callout: none;
+}
+
+img,
+video,
+canvas {
+  max-width: 100%;
+}
+
+button,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+.safe-area-inset {
+  padding-top: env(safe-area-inset-top);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}

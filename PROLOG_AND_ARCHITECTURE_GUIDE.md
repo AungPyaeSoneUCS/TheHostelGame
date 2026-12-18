@@ -1,6 +1,25 @@
-# Architecture & Prolog Logic Guide: The Hostel (Hostel 1998)
+<div align="center">
+
+# Architecture & Prolog Logic Guide
+
+**The Hostel (Hostel 1998) - Technical Architecture Reference**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github&logoColor=white)](https://github.com/AungPyaeSoneUCS/TheHostelGame)
+[![Main README](https://img.shields.io/badge/Main-README-29543e)](./README.md)
+[![Docs Index](https://img.shields.io/badge/Docs-Index-447d60)](./docs/README.md)
+
+</div>
+
+---
 
 > Comprehensive technical explanation of the frontend architecture, TypeScript implementation, state management, procedural audio, and the Prolog declarative knowledge base (facts, rules, predicates, and bridge integration).
+
+## Quick Overview
+
+- **Frontend:** React 19 + TypeScript + Vite + Tailwind CSS
+- **Game Logic:** Prolog knowledge base (spirit_labyrinth.pl) + TS bridge (src/engine/PrologBridge.ts)
+- **State:** React context/store + localStorage persistence
+- **Audio:** Procedural Web Audio engine + asset playback
 
 ---
 
@@ -343,3 +362,11 @@ sequenceDiagram
 | **Cassette Climax** | `WellInteriorDeepView.tsx` | `insert_cassette_tape/0`<br/>`play_cassette_tape/0` | Tape song (47.8s) $\rightarrow$ `conduit_unlocked` $\rightarrow$ Seance Climax |
 
 ---
+
+---
+
+<div align="center">
+
+[Main README](./README.md) • [Docs Index](./docs/README.md) • [GitHub](https://github.com/AungPyaeSoneUCS/TheHostelGame)
+
+</div>

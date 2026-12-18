@@ -1,4 +1,14 @@
-# The Hostel (အဆောင်) — Project Documentation
+<div align="center">
+
+# Project Documentation
+
+**The Hostel (အဆောင်) — Official Project Overview**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?logo=github&logoColor=white)](https://github.com/AungPyaeSoneUCS/TheHostelGame)
+[![Main README](https://img.shields.io/badge/Main-README-29543e)](../README.md)
+[![Docs Index](https://img.shields.io/badge/Docs-Index-447d60)](./README.md)
+
+</div>
 
 ---
 
@@ -35,3 +45,11 @@ The gameplay synthesizes classic point-and-click environmental exploration with 
 Technologically, *The Hostel* breaks new ground by embedding an authoritative Prolog declarative logic engine (*Tau-Prolog*) directly into a client-side modern web stack featuring React 19, TypeScript 5.8, Vite 6, and Tailwind CSS 4. Unlike conventional games governed by fragile imperative flag systems, *The Hostel* models its entire world topology, spatial accessibility, inventory invariants, and puzzle validation as formal relational predicates. A bidirectional bridge synchronizes Prolog queries with React’s reactive state and local storage, ensuring strict state determinism and eliminating sequence breaks. This is complemented by a custom Web Audio API procedural synthesizer that dynamically models binaural monsoon rain, footstep reverberations, and unsettling audio drones based on real-time stress levels.
 
 Furthermore, the narrative depth is heightened by an ensemble cast of university investigators, each defined by individual psychological traits, stress thresholds, and composure multipliers. The player's decisions directly influence investigator stability, determining whether the group uncovers the full truth or succumbs to supernatural hysteria. Ultimately, *The Hostel* stands as both an engaging commercial-grade adventure game and a compelling demonstration of declarative engineering in interactive fiction.
+
+---
+
+<div align="center">
+
+[Main README](../README.md) • [Docs Index](./README.md) • [GitHub](https://github.com/AungPyaeSoneUCS/TheHostelGame)
+
+</div>

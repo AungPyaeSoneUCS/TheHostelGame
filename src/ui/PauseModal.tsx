@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { sound } from '../engine/audioEngine';
-import { Volume2, VolumeX, RotateCcw } from 'lucide-react';
+import { Maximize, Minimize, Volume2, VolumeX, RotateCcw } from 'lucide-react';
 
 export interface PauseModalProps {
   isOpen: boolean;
@@ -23,6 +23,13 @@ export const PauseModal: React.FC<PauseModalProps> = ({
   const navigate = useNavigate();
   const [isMuted, setIsMuted] = useState<boolean>(() => sound.getMuted());
   const [showSettings, setShowSettings] = useState<boolean>(false);
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(() => !!document.fullscreenElement);
+
+  useEffect(() => {
+    const onFullscreenChange = () => setIsFullscreen(!!document.fullscreenElement);
+    document.addEventListener('fullscreenchange', onFullscreenChange);
+    return () => document.removeEventListener('fullscreenchange', onFullscreenChange);
+  }, []);
 
   if (!isOpen) return null;
 
@@ -34,6 +41,18 @@ export const PauseModal: React.FC<PauseModalProps> = ({
   const handleToggleAudio = () => {
     const nextMuted = sound.toggleMute();
     setIsMuted(nextMuted);
+  };
+
+  const handleToggleFullscreen = async () => {
+    try {
+      if (!document.fullscreenElement) {
+        await document.documentElement.requestFullscreen();
+      } else {
+        await document.exitFullscreen();
+      }
+    } catch {
+      // Fullscreen may be blocked by browser/device policy.
+    }
   };
 
   const handleReturnToMainMenu = () => {
@@ -86,7 +105,7 @@ export const PauseModal: React.FC<PauseModalProps> = ({
 
           {showSettings && (
             <div className="p-3.5 rounded-none bg-[#020504]/90 space-y-2.5 text-xs font-burmese text-[#b1d4c2] leading-[1.75]">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-3">
                 <span>နောက်ခံနှင့် အသံသက်ရောက်မှုများ -</span>
                 <button
                   onClick={handleToggleAudio}
@@ -103,6 +122,16 @@ export const PauseModal: React.FC<PauseModalProps> = ({
                       <span>အသံပိတ်မည်</span>
                     </>
                   )}
+                </button>
+              </div>
+              <div className="flex items-center justify-between gap-3">
+                <span>မျက်နှာပြင်အပြည့် -</span>
+                <button
+                  onClick={handleToggleFullscreen}
+                  className="px-2.5 py-1 rounded-none bg-[#0b140f] hover:bg-[#101c15] text-[#6ea889] hover:text-[#b1d4c2] flex items-center gap-1.5 cursor-pointer transition-colors"
+                >
+                  {isFullscreen ? <Minimize className="w-3.5 h-3.5" /> : <Maximize className="w-3.5 h-3.5" />}
+                  <span>{isFullscreen ? 'ပိတ်မည်' : 'ဖွင့်မည်'}</span>
                 </button>
               </div>
               <div className="text-[10px] text-[#447d60] pt-1">

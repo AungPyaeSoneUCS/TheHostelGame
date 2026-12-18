@@ -1,6 +1,12 @@
 ﻿<div align="center">
 
-# The Hostel (Hostel 1998)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020504,50:112319,100:29543e&height=210&section=header&text=The%20Hostel&fontSize=54&fontColor=e0f0e7&animation=fadeIn&fontAlignY=38&desc=Hostel%201998%20%E2%80%A2%20Burmese%20Supernatural%20Mystery&descAlignY=58&descSize=18" alt="The Hostel animated header" width="100%" />
+
+<p>
+  <a href="https://github.com/AungPyaeSoneUCS/TheHostelGame">
+    <img src="https://img.shields.io/badge/GitHub-AungPyaeSoneUCS%2FTheHostelGame-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository" />
+  </a>
+</p>
 
 **A Burmese supernatural mystery visual novel / point-and-click adventure**  
 *Investigate the 1998 dormitory haunting through exploration, evidence, and declarative logic.*
@@ -9,6 +15,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![PWA](https://img.shields.io/badge/PWA-Installable-5A0FC8?logo=pwa&logoColor=white)](./public/manifest.webmanifest)
 [![Prolog](https://img.shields.io/badge/Logic-Prolog-8B0000)](./spirit_labyrinth.pl)
 
 <br/>
@@ -36,6 +43,9 @@ To survive, you must explore haunted spaces, collect evidence, solve environment
 - **Bilingual narrative** - English + Myanmar Unicode (UTF-8) presentation.
 - **Atmospheric audio** - Procedural Web Audio effects plus story audio assets.
 - **3D/2D hybrid experience** - React UI with Three.js / React Three Fiber scene elements.
+- **PWA install support** - Web app manifest + service worker for installable app experience.
+- **Mobile & responsive layout** - Viewport/safe-area tuning for desktop and mobile screens.
+- **Fullscreen mode** - In-game fullscreen toggle (Pause menu settings).
 
 ## Story & Gameplay
 
@@ -107,6 +117,12 @@ Open **http://localhost:3000**
 | `npm run typecheck` | Alias for TypeScript checks |
 | `npm run clean` | Remove `dist/` and `server.js` (cross-platform) |
 
+## PWA / Mobile / Fullscreen
+
+- **Install as app (PWA):** supported via `public/manifest.webmanifest` + `public/sw.js` (service worker registers in production builds).
+- **Fullscreen mode:** open **Pause Menu → Settings** and use the fullscreen toggle.
+- **Mobile/responsive:** responsive viewport meta, safe-area support, and mobile-friendly base layout styles are included.
+
 ## Project Structure
 
 ```text
@@ -161,6 +177,9 @@ swipl -s spirit_labyrinth.pl -g "run_tests, halt."
 
 <div align="center">
 
-Built with React + TypeScript + Prolog for a folklore-driven mystery experience.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:29543e,50:112319,100:020504&height=120&section=footer" alt="Animated footer" width="100%" />
+
+**Built with React + TypeScript + Prolog**  
+[<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />](https://github.com/AungPyaeSoneUCS/TheHostelGame)
 
 </div>
