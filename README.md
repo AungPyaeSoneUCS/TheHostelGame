@@ -1,131 +1,166 @@
+﻿<div align="center">
+
 # The Hostel (Hostel 1998)
 
-> A 1998 Myanmar Hostel supernatural mystery visual novel / point-and-click adventure built with **React 19**, **TypeScript**, **Vite 6**, **Tailwind CSS 4**, and an authoritative **Prolog** declarative logic engine.
+**A Burmese supernatural mystery visual novel / point-and-click adventure**  
+*Investigate the 1998 dormitory haunting through exploration, evidence, and declarative logic.*
+
+[![React](https://img.shields.io/badge/React-19-20232a?logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Prolog](https://img.shields.io/badge/Logic-Prolog-8B0000)](./spirit_labyrinth.pl)
+
+<br/>
+
+<img src="./public/assets/main_menu.jpg" alt="The Hostel main menu" width="900" />
+
+</div>
 
 ---
 
-## Overview
+## About
 
-### Narrative Premise
-In **2026**, six university students gather in an abandoned dormitory to perform an ancient *nat-calling* ritual. Their goal: uncover the truth behind the unsolved **1998 murder of student Mama May**. When the ritual offering glass shatters, the chosen protagonist (MC) loses consciousness and awakens trapped inside an isolated **1998 temporal echo** of the hostel.
+**The Hostel** is a psychological folk-horror mystery set across two timelines.
 
-The five friends in 2026 attempt to maintain the metaphysical anchor and revive the MC, acting as the environmental countdown clock. The protagonist must navigate the haunted corridors, solve environmental puzzles, gather physical evidence, interrogate spiritual entities, and decode the murder mystery before composure collapses or the temporal anchor dissolves forever.
+In **2026**, six university students perform an ancient *nat-calling* ritual inside an abandoned dormitory to uncover the truth behind the unsolved **1998 murder of Mama May**. When the ritual shatters, the protagonist is pulled into a **1998 temporal echo** of the hostel.
 
-### Dual Spiritual Entities
-1. **Mama May (The Victim)**
-   - Cannot lie, but due to the trauma of her death, speaks only in poetic, symbolic riddles.
-   - Decoding her clues soothes her spirit; misinterpreting her increases her grief.
-2. **The Hostel Guardian Nat (The Gatekeeper)**
-   - Speaks in **pairs of statements** where **exactly one is true** and one is false.
-   - Tests mortal discernment against physical proof discovered in the rooms. Trusting an unverified claim causes psychological damage and flags the protagonist as deceived.
+To survive, you must explore haunted spaces, collect evidence, solve environmental puzzles, and interrogate two spiritual entities before your composure - and the ritual anchor - collapse.
 
----
+## Key Features
 
-## Game Structure
+- **Dual-timeline mystery** - A 2026 séance frames a playable 1998 investigation.
+- **Point-and-click exploration** - Inspect rooms, collect clues, unlock routes, and solve puzzles.
+- **Declarative game logic** - World rules and puzzle validation are modeled in Prolog (`spirit_labyrinth.pl`) and bridged into TypeScript.
+- **Psychological tension systems** - Composure, timed pressure, and consequence-driven choices shape outcomes.
+- **Bilingual narrative** - English + Myanmar Unicode (UTF-8) presentation.
+- **Atmospheric audio** - Procedural Web Audio effects plus story audio assets.
+- **3D/2D hybrid experience** - React UI with Three.js / React Three Fiber scene elements.
 
-- **Chapter 1: The Locked Room (Room 4B)**  
-  Awaken in the decaying bedroom. Search desk drawers, find hairpins, keys, and examine the cracked wardrobe to unlock the heavy door into the corridor.
-- **Chapter 2: Corridors of the Past (East & West Wings)**  
-  Explore the communal washrooms, student locker bay, the sacred prayer shrine altar, and the locked Caretaker's office. Decipher the 6-digit padlock combination (`290418`), endure spectral encounters, and interrogate the Guardian Nat.
-- **Chapter 3: The Depths & The Seance Climax**  
-  Escape into the stormy courtyard. Pump out the flooded subterranean garage via the interactive valve mini-game, cut overgrown banyan roots, rig an iron pulley and rope into the dried well, insert May's lost cassette tape, and crawl through the opened storm conduit into the final Room 101 seance circle.
+## Story & Gameplay
 
----
+### The Two Spirits
+
+| Entity | Role | How They Speak |
+|---|---|---|
+| **Mama May** | The victim | Speaks in poetic, symbolic riddles. She cannot lie, but her trauma obscures the truth. |
+| **Hostel Guardian Nat** | The gatekeeper | Speaks in paired claims where **one is true and one is false**. Discernment is required. |
+
+### Chapter Flow
+
+| Chapter | Title | Focus |
+|---|---|---|
+| **1** | The Locked Room (Room 4B) | Escape the starting room by inspecting objects, finding keys, and unlocking the door. |
+| **2** | Corridors of the Past | Explore east/west wings, lockers, prayer altar, and caretaker office; solve the `290418` padlock. |
+| **3** | The Depths & The Seance Climax | Drain the garage, rig the well descent, play May's cassette, and reach the final seance. |
 
 ## Tech Stack
 
-- **Frontend**: React 19, TypeScript 5.8, Vite 6, Tailwind CSS 4, Motion/React
-- **3D / Scene**: Three.js, React Three Fiber, Drei, Rapier
-- **Logic Core**: Prolog (`spirit_labyrinth.pl`) + TypeScript bridge (`src/engine/PrologBridge.ts`)
-- **Audio**: Web Audio API procedural synthesizer (`src/engine/audioEngine.ts`) + HTML5 audio for story songs
-- **Localization**: English + Myanmar Unicode (UTF-8)
-
----
+| Layer | Tools |
+|---|---|
+| **Frontend** | React 19, TypeScript 5.8, Vite 6, Tailwind CSS 4, Motion |
+| **3D / Rendering** | Three.js, @react-three/fiber, @react-three/drei, Rapier |
+| **Game Logic** | SWI-Prolog knowledge base + TypeScript bridge (`src/engine/PrologBridge.ts`) |
+| **Audio** | Web Audio API (`src/engine/audioEngine.ts`) + HTML5 audio assets |
+| **Routing / UI** | React Router, Lucide icons |
 
 ## Quick Start
 
 ### Prerequisites
-- **Node.js** v18+ (v20+ recommended)
-- **npm** v9+
-- *(Optional)* [SWI-Prolog](https://www.swi-prolog.org/) 8.x/9.x for running the standalone Prolog prototype/tests
 
-### Install & Run
+- **Node.js** 18+ (20+ recommended)
+- **npm** 9+
+- *(Optional)* **SWI-Prolog** 8.x/9.x for standalone Prolog runs/tests
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/AungPyaeSoneUCS/TheHostelGame.git
-   cd TheHostelGame
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **(Optional) Create a local env file**
-   ```bash
-   # Windows (PowerShell)
-   Copy-Item .env.example .env
-
-   # macOS/Linux
-   cp .env.example .env
-   ```
-   The current frontend does not require API keys to run locally. `.env` is ignored by git.
-
-4. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-   App URL: http://localhost:3000
-
-### Build & Verify
+### Run Locally
 
 ```bash
-npm run build      # Production build (dist/)
-npm run preview    # Preview the production build
-npm run lint       # TypeScript check (tsc --noEmit)
-npm run typecheck  # Same as lint
-npm run clean      # Remove dist/ and server.js (cross-platform)
+# 1) Clone
+git clone https://github.com/AungPyaeSoneUCS/TheHostelGame.git
+cd TheHostelGame
+
+# 2) Install dependencies
+npm install
+
+# 3) (Optional) create local env file
+# Windows PowerShell:
+Copy-Item .env.example .env
+# macOS/Linux:
+# cp .env.example .env
+
+# 4) Start dev server
+npm run dev
 ```
 
+Open **http://localhost:3000**
+
+> The current frontend runs locally without API keys. `.env` is ignored by git.
+
+## Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start Vite dev server (`localhost:3000`) |
+| `npm run build` | Create production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run TypeScript checks (`tsc --noEmit`) |
+| `npm run typecheck` | Alias for TypeScript checks |
+| `npm run clean` | Remove `dist/` and `server.js` (cross-platform) |
+
+## Project Structure
+
+```text
+.
+├── public/                  # Static assets (images, audio, models, fonts)
+├── src/
+│   ├── components/          # Game views, modals, and interactive UI
+│   ├── data/                # Game data, routes, items, dialogues
+│   ├── engine/              # Prolog bridge + audio engine
+│   ├── pages/               # Chapter/page-level screens
+│   ├── scene3d/             # 3D scene components
+│   ├── store/               # Game state/context
+│   └── ui/                  # Shared UI/design system pieces
+├── docs/                    # Design/phase/technical documentation
+├── lore/                    # Story bible, characters, clues, timeline
+├── spirit_labyrinth.pl      # Prolog knowledge base / rules
+└── dev_terminal_test.pl     # Prolog terminal test entry
+```
+
+## Documentation
+
+- [Project Documentation](./docs/PROJECT_DOCUMENTATION.md)
+- [Architecture & Prolog Guide](./PROLOG_AND_ARCHITECTURE_GUIDE.md)
+- [Design System](./docs/DESIGN_SYSTEM.md)
+- [Docs Index](./docs/README.md)
+
+## Optional: Run Prolog Standalone
+
+If you have SWI-Prolog installed:
+
+```bash
+# Interactive terminal prototype
+swipl -s spirit_labyrinth.pl -g play
+
+# Run PLUnit tests
+swipl -s spirit_labyrinth.pl -g "run_tests, halt."
+```
+
+## Controls (Gameplay)
+
+- **Mouse / Click**: Inspect hotspots, move between areas, interact with objects
+- **Inventory**: Select/use collected items for puzzles
+- **Spacebar**: Pump valve during the garage mini-game
+- **Esc / Pause UI**: Open pause/settings
+
+## Notes
+
+- This repository includes large media assets (images/audio/models) for the full game experience.
+- For development issues, run `npm run lint` first to catch TypeScript errors.
+
 ---
 
-### (Optional) Running Standalone Prolog Logic & Tests
+<div align="center">
 
-To explore or verify the pure Prolog rules engine independently of the web browser:
+Built with React + TypeScript + Prolog for a folklore-driven mystery experience.
 
-- **Run Interactive Terminal Game**:
-  ```bash
-  swipl -s spirit_labyrinth.pl -g play
-  ```
-
-- **Run Prolog Unit Test Suite (PLUnit)**:
-  ```bash
-  swipl -s spirit_labyrinth.pl -g "run_tests, halt."
-  ```
-
----
-
-## 🕹️ Controls & Gameplay Mechanics
-
-- **Mouse Navigation & Inspection**: Click highlighted hotspot areas to inspect objects, pick up clues, or move between rooms.
-- **Inventory Bar**: Displays currently held items. Click items to inspect or combine with environment targets.
-- **Garage Valve Mini-Game**: Rapidly press the **Spacebar** to turn the rusted drainage valve against water pressure until the meter reaches 100%.
-- **Composure / Sanity Meter**: Frightening events, wrong combination attempts, and deception drain composure. Reaching 0% results in psychological collapse.
-- **Temporal Countdown Clock**: Tracks remaining time before the 2026 psychic anchor breaks.
-- **Audio & Pause Settings**: Click the speaker icon in the top HUD to toggle mute, or press Escape / Pause to access the options menu.
-
----
-
-## 📚 Technical Documentation
-
-For an in-depth explanation of how TypeScript, React, state persistence, and Prolog (facts, rules, predicates, and bridge queries) work together under the hood, refer to:
-
-👉 **[Architecture & Prolog Logic Guide (`PROLOG_AND_ARCHITECTURE_GUIDE.md`)](./PROLOG_AND_ARCHITECTURE_GUIDE.md)**
-
----
-
-## 👥 Authors & Acknowledgements
-
-- Developed by the **The-Hostel Development Team**.
-- Original concept inspired by traditional Myanmar folklore, nat rituals, and 1990s university dormitory mysteries.
+</div>
