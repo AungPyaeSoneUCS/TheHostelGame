@@ -43,3 +43,14 @@ git push -u origin feature/your-change
 ```
 
 Then open a pull request against `main` and merge it.
+
+## Reciprocal example
+
+When `AungPyaeSoneUIT` authors a change and wants to credit `AungPyaeSoneUCS`
+(whose email is private), use the account's GitHub-provided `noreply` address:
+
+```text
+Document reciprocal co-author example
+
+Co-authored-by: Aung Pyae Sone <72586836+AungPyaeSoneUCS@users.noreply.github.com>
+```
